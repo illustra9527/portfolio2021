@@ -8,6 +8,14 @@ export default {
     ],
     timelineData: [
         {
+            timestamp: 'Mar. 2022 - present',
+            title: '前端工程師',
+            compony: '昕力資訊 (TPIsoftware)',
+            work: [
+                '1. 參與過八個專案的開發週期，經驗涵蓋從零建置的新專案至既有系統維護', '2. 精通 Vue 2 與 Vue 3 技術棧，並負責跨平台 App (Hybrid App) 的功能實作與上架流程', '3. 專注於元件模組化設計，有效提升開發效率與系統穩定性，並提供適宜的前端解決方案'
+            ]
+        },
+        {
             timestamp: 'Mar. 2020 - present',
             title: '網頁前端工程師',
             compony: '凡谷興業有限公司 | 台中市西屯區',
