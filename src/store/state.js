@@ -16,7 +16,7 @@ export default {
             ]
         },
         {
-            timestamp: 'Mar. 2020 - present',
+            timestamp: 'Mar. 2020 - Mar. 2022',
             title: '網頁前端工程師',
             compony: '凡谷興業有限公司 | 台中市西屯區',
             work: [
